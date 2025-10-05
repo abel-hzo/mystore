@@ -53,3 +53,15 @@ h4 {
 .button:hover {
     background-color: #12ed12;
 }
+
+h6 {
+    width: 400px;
+    padding: 13px;
+    margin: auto;
+    background-color: red;
+    color: white;
+    font-size: 18px;
+    text-align: center;
+    border-radius: 8px;
+    display: none;
+}
