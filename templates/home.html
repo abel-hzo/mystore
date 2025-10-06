@@ -4,10 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 <body>
 
-    <h1>Bienvenido a la pagina!!!</h1>
+    <h1 class="Title">Bienvenido {{ data.name }}!</h1>
     
     <script src="{{ url_for('static', filename='js/main.js') }}"></script>
 </body>
