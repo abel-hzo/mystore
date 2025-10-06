@@ -1,4 +1,4 @@
-from flask import Flask, render_template
+from flask import Flask, render_template, request, redirect
 from models.user import User
 from controllers.usercontroller import UserController
 from repositories.userrepository import UserRepository
@@ -7,6 +7,10 @@ app = Flask(__name__)
 
 @app.route("/")
 def index():
+    
+    auth = request.cookies.get("login_cookie")
+    if auth != None:
+        return redirect("/home")
 
     # users = [
     #     User(name="Platon", email="platon@gmail.com", birthday="26/12/1995", passw="platon123"),
